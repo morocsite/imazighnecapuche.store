@@ -28,32 +28,32 @@ const IMAZIGHN = {
       name: "Black Hoodie — White Amazigh Logo",
       color: "Black",
       logo: "White Amazigh Logo",
-      front: "images/black-white-front.webp",
-      back: "images/black-white-back.webp"
+      front: "images/black-white-front.jpeg",
+      back: "images/black-white-back.jpeg"
     },
 
     "white-black": {
       name: "White Hoodie — Black Amazigh Logo",
       color: "White",
       logo: "Black Amazigh Logo",
-      front: "images/white-black-front.webp",
-      back: "images/white-black-back.webp"
+      front: "images/white-black-front.jpeg",
+      back: "images/white-black-back.jpeg"
     },
 
     "black-color": {
       name: "Black Hoodie — Amazigh Colors",
       color: "Black",
       logo: "Multicolor Amazigh Logo",
-      front: "images/black-color-front.webp",
-      back: "images/black-color-back.webp"
+      front: "images/black-color-front.jpeg",
+      back: "images/black-color-back.jpeg"
     },
 
     "white-color": {
       name: "White Hoodie — Amazigh Colors",
       color: "White",
       logo: "Multicolor Amazigh Logo",
-      front: "images/white-color-front.webp",
-      back: "images/white-color-back.webp"
+      front: "images/white-color-front.jpeg",
+      back: "images/white-color-back.jpeg"
     }
   }
 };
